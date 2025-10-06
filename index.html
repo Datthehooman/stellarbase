@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nike Nocta Cardinal Stock Woven Short Black - Premium stretch fabric shorts for comfort and mobility. Lightweight fabric moves sweat away. Available in sizes S, M, L, XL."
+    />
+    <meta
+      name="keywords"
+      content="Nike, Nocta, shorts, athletic wear, black shorts, woven shorts"
+    />
+    <title>
+      Nike Nocta Cardinal Stock Woven Short Black - $85.00 | AREA 51
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-content">
+        <div class="header-left">
+          <div class="logo">AREA 51</div>
+          <nav>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Footwear</a>
+            <a href="#">Accessories</a>
+            <a href="#">Sale</a>
+          </nav>
+        </div>
+        <div class="header-right">
+          <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+            CART <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <div class="product-layout">
+        <!-- Product Images -->
+        <div class="product-images">
+          <!-- Images will be dynamically rendered -->
+        </div>
+
+        <!-- Product Info -->
+        <div class="product-info">
+          <!-- Product info will be dynamically rendered -->
+        </div>
+      </div>
+    </main>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h2 class="cart-title">
+          Your Cart (<span id="cartItemCount">0</span>)
+        </h2>
+        <button class="cart-close" id="cartClose" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">Your cart is empty</div>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display: none">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </aside>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">Added to cart!</div>
+    <script src="script.js"></script>
+  </body>
+</html>
